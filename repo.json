@@ -1,0 +1,64 @@
+{
+  "repo": "HP-ProBook-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "HP ProBook",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP ProBook (6 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "hp",
+    "probook"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/HP/ProBook/430 440 450 470 G1",
+      "slug": "hp-probook-430-440-450-470-g1-efi",
+      "title_en": "HP ProBook 430 440 450 470 G1",
+      "folder": "HP-ProBook-430-440-450-470-G1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/ProBook/430 440 450 470 G2",
+      "slug": "hp-probook-430-440-450-470-g2-efi",
+      "title_en": "HP ProBook 430 440 450 470 G2",
+      "folder": "HP-ProBook-430-440-450-470-G2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/ProBook/430 440 450 470 G3",
+      "slug": "hp-probook-430-440-450-470-g3-efi",
+      "title_en": "HP ProBook 430 440 450 470 G3",
+      "folder": "HP-ProBook-430-440-450-470-G3",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/ProBook/640 650 G1",
+      "slug": "hp-probook-640-650-g1-efi",
+      "title_en": "HP ProBook 640 650 G1",
+      "folder": "HP-ProBook-640-650-G1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/ProBook/640 650 G4",
+      "slug": "hp-probook-640-650-g4-efi",
+      "title_en": "HP ProBook 640 650 G4",
+      "folder": "HP-ProBook-640-650-G4",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/ProBook/640 650 G5",
+      "slug": "hp-probook-640-650-g5-efi",
+      "title_en": "HP ProBook 640 650 G5",
+      "folder": "HP-ProBook-640-650-G5",
+      "version": "1.0.8"
+    }
+  ]
+}
