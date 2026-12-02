@@ -17,12 +17,12 @@
 
 ## Supported Models
 
-- **HP ProBook 430 440 450 470 G1** — [EFI Download](https://github.com/ocboot/HP-ProBook-Hackintosh-EFI/releases/download/latest/HP-ProBook-430-440-450-470-G1-EFI.7z) · [Details](https://ocboot.com/hp-probook-430-440-450-470-g1-efi/)
-- **HP ProBook 430 440 450 470 G2** — [EFI Download](https://github.com/ocboot/HP-ProBook-Hackintosh-EFI/releases/download/latest/HP-ProBook-430-440-450-470-G2-EFI.7z) · [Details](https://ocboot.com/hp-probook-430-440-450-470-g2-efi/)
-- **HP ProBook 430 440 450 470 G3** — [EFI Download](https://github.com/ocboot/HP-ProBook-Hackintosh-EFI/releases/download/latest/HP-ProBook-430-440-450-470-G3-EFI.7z) · [Details](https://ocboot.com/hp-probook-430-440-450-470-g3-efi/)
-- **HP ProBook 640 650 G1** — [EFI Download](https://github.com/ocboot/HP-ProBook-Hackintosh-EFI/releases/download/latest/HP-ProBook-640-650-G1-EFI.7z) · [Details](https://ocboot.com/hp-probook-640-650-g1-efi/)
-- **HP ProBook 640 650 G4** — [EFI Download](https://github.com/ocboot/HP-ProBook-Hackintosh-EFI/releases/download/latest/HP-ProBook-640-650-G4-EFI.7z) · [Details](https://ocboot.com/hp-probook-640-650-g4-efi/)
-- **HP ProBook 640 650 G5** — [EFI Download](https://github.com/ocboot/HP-ProBook-Hackintosh-EFI/releases/download/latest/HP-ProBook-640-650-G5-EFI.7z) · [Details](https://ocboot.com/hp-probook-640-650-g5-efi/)
+- **HP ProBook 430 440 450 470 G1** — [EFI Download](https://github.com/ocboot/HP-ProBook-Hackintosh-EFI/releases/download/latest/HP-ProBook-430-440-450-470-G1-EFI.7z) · [Details](https://ocboot.com/hp-probook-430-440-450-470-g1-hackintosh-efi/)
+- **HP ProBook 430 440 450 470 G2** — [EFI Download](https://github.com/ocboot/HP-ProBook-Hackintosh-EFI/releases/download/latest/HP-ProBook-430-440-450-470-G2-EFI.7z) · [Details](https://ocboot.com/hp-probook-430-440-450-470-g2-hackintosh-efi/)
+- **HP ProBook 430 440 450 470 G3** — [EFI Download](https://github.com/ocboot/HP-ProBook-Hackintosh-EFI/releases/download/latest/HP-ProBook-430-440-450-470-G3-EFI.7z) · [Details](https://ocboot.com/hp-probook-430-440-450-470-g3-hackintosh-efi/)
+- **HP ProBook 640 650 G1** — [EFI Download](https://github.com/ocboot/HP-ProBook-Hackintosh-EFI/releases/download/latest/HP-ProBook-640-650-G1-EFI.7z) · [Details](https://ocboot.com/hp-probook-640-650-g1-hackintosh-efi/)
+- **HP ProBook 640 650 G4** — [EFI Download](https://github.com/ocboot/HP-ProBook-Hackintosh-EFI/releases/download/latest/HP-ProBook-640-650-G4-EFI.7z) · [Details](https://ocboot.com/hp-probook-640-650-g4-hackintosh-efi/)
+- **HP ProBook 640 650 G5** — [EFI Download](https://github.com/ocboot/HP-ProBook-Hackintosh-EFI/releases/download/latest/HP-ProBook-640-650-G5-EFI.7z) · [Details](https://ocboot.com/hp-probook-640-650-g5-hackintosh-efi/)
 
 ## Installation Guide
 
